@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+joblib
+pandas
+numpy
+scikit-learn==1.6.1
+opencv-python
+mediapipe
