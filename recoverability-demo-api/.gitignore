@@ -11,3 +11,5 @@ __pycache__/
 .env
 .venv/
 venv/
+!assets/
+!assets/phase1-predict-200ok.png
